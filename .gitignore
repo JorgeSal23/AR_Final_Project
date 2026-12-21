@@ -1,0 +1,27 @@
+# Unity generated folders
+/NsdkSamples/[Ll]ibrary/
+/NsdkSamples/[Tt]emp/
+/NsdkSamples/[Oo]bj/
+/NsdkSamples/[Bb]uild/
+/NsdkSamples/[Bb]uilds/
+/NsdkSamples/[Ll]ogs/
+/NsdkSamples/[Uu]ser[Ss]ettings/
+/NsdkSamples/[Mm]emoryCaptures/
+/NsdkSamples/.utmp/
+
+# IDE files Unity regenerates
+/NsdkSamples/*.csproj
+/NsdkSamples/*.sln
+/NsdkSamples/.vs/
+/NsdkSamples/.vscode/
+/NsdkSamples/.idea/
+/NsdkSamples/.vsconfig
+
+# Build output
+*.apk
+*.aab
+*.unitypackage
+
+# OS files
+.DS_Store
+Thumbs.db
